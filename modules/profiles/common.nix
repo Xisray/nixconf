@@ -1,5 +1,6 @@
 {self, ...}: {
   flake.nixosModules.common = {
+    pkgs,
     pkgsUnfree,
     inputs,
     ...
@@ -38,7 +39,7 @@
       self.nixosModules.mpv
     ];
     appearance.wallpapers.source = inputs.wallpapers;
-    appearance.fonts.packages = [pkgsUnfree.corefonts];
+    appearance.fonts.packages = [pkgsUnfree.corefonts pkgs.vista-fonts];
     preferences.persistence.data.directories = [
       "Downloads"
       "Documents"
@@ -46,5 +47,17 @@
       "Pictures"
       ".ssh"
     ];
+
+    fonts.fontconfig = {
+      enable = true;
+      antialias = true;
+      hinting = {
+        enable = true;
+        style = "slight";
+      };
+      subpixel = {
+        rgba = "rgb";
+      };
+    };
   };
 }
