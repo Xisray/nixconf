@@ -178,6 +178,8 @@
         XCURSOR_THEME = cfg.cursor.name;
         XCURSOR_SIZE = cfg.cursor.size;
       };
+      homefs.files.".local/icons/${cfg.cursor.name}".source = "${cfg.cursor.package}/share/icons/${cfg.cursor.name}";
+      homefs.files.".icons/${cfg.cursor.name}".source = "${cfg.cursor.package}/share/icons/${cfg.cursor.name}";
       fonts = {
         packages =
           cfg.fonts.packages
