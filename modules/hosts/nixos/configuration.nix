@@ -4,9 +4,14 @@
       self.nixosModules.common
       self.nixosModules.nvidia
       self.nixosModules.bluetooth
+      self.nixosModules.prismlauncher
+      self.nixosModules.steam
     ];
     systemd.tpm2.enable = false;
     boot.initrd.systemd.tpm2.enable = false;
+    boot.extraModprobeConfig = ''
+      options hid_apple fnmode=2
+    '';
     system.stateVersion = "26.05";
     preferences = {
       mouse = {
@@ -33,6 +38,7 @@
         };
       };
     };
+    # user.packages = [pkgs.inkscape pkgs.gimp];
 
     appearance = {
       scheme = "${pkgs.base24-schemes}/share/themes/ayu-mirage.yaml";
