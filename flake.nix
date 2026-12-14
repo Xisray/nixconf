@@ -25,7 +25,7 @@
     };
     devenv.url = "github:cachix/devenv";
 
-    # cliamp.url = "github:bjarneo/cliamp";
+    cliamp.url = "github:bjarneo/cliamp";
     # opencode = {
     #   url = "github:anomalyco/opencode";
     #   inputs.nixpkgs.follows = "nixpkgs";
@@ -34,6 +34,7 @@
       url = "github:Xisray/wallpapers";
       flake = false;
     };
+    llm-agents.url = "github:numtide/llm-agents.nix";
   };
 
   outputs = inputs:
