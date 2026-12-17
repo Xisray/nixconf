@@ -1,0 +1,39 @@
+- [x] fix niri border
+- [x] fix noctalia opacity(0.97)
+- [x] gtk
+- [x] starship
+- [x] qt
+- [x] kvantum
+- [x] font
+- [x] icons
+- [/] firefox
+- [x] yazi def file choser
+- [x] udiskie
+- [x] add ocr
+- [x] add colorpicker
+- [x] add screenshot
+- [x] add cliamp
+- [x] add voxtype
+- [x] add tg + theming
+- [x] add libreoffice + theming
+- [x] vm
+- [x] nvim тема применяется не сразу, нужен ребут
+- [x] переписать там systemd сервисы(перенести в wrappers см voxtype как реф)
+- [x] clash verge disable update check
+- [x] times new roman fonts
+- [ ] скрол скриншот
+- [x] просмотр фоток
+- [ ] просмотр видео
+- [ ] bat применение темы(кеш) можно глянуть старый wrapper
+
+- [x] tg
+- [ ] opencode wrapper
+- [ ] proxy
+- [ ] fastfetch
+- [ ] проверить мб не нужно ставить systemd пакеты от wrappers
+- [ ] overlays вместо self'.packages - не работает нужно что-то придумать
+- [ ] доделать devShells
+- [ ] direnv как wrapper
+- [ ] в fish не нравится ${pkgs.stdenv....}
+- [ ] wl-mirror
+- [ ] for screencast window rules
