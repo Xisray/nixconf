@@ -154,12 +154,12 @@
             "https://github.com"
             "https://yandex.ru"
             "https://deepseek.com"
-            "https://reyohoho.gitlab.io"
             "https://grok.com"
             "https://mail.ru"
             "https://habr.com"
             "https://chatgpt.com"
             "https://claude.ai"
+            "https://cloudflare.com"
             "https://vk.com"
             "https://google.com"
             "https://steampowered.com"
@@ -167,11 +167,14 @@
             "https://perplexity.ai"
             "https://max.ru"
             "https://discord.com"
+            "https://twitch.tv"
+            "https://kick.com"
+            "https://reyohoho.com"
           ];
           AllowSession = [];
           Block = [];
           Locked = true;
-          Behavior = "reject-foreign";
+          Behavior = "partition-foreign";
           BehaviorPrivateBrowsing = "reject";
         };
         Permissions = {
