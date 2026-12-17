@@ -1,6 +1,6 @@
 {
   flake.nixosModules.codex-app = {
-    pkgs,
+    pkgsUnfree,
     config,
     inputs,
     ...
@@ -10,12 +10,12 @@
       then
         (
           inputs.wrappers.lib.wrapPackage {
-            inherit pkgs;
-            package = pkgs.chatgpt;
+            pkgs = pkgsUnfree;
+            package = pkgsUnfree.chatgpt;
             env = config.preferences.proxy.env;
           }
         )
-      else pkgs.chatgpt;
+      else pkgsUnfree.chatgpt;
   in {
     user.packages = [
       chatgpt

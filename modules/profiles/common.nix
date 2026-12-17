@@ -40,7 +40,7 @@
       self.nixosModules.codex-app
     ];
     appearance.wallpapers.source = inputs.wallpapers;
-    appearance.fonts.packages = [pkgsUnfree.corefonts pkgs.vista-fonts];
+    appearance.fonts.packages = [pkgsUnfree.corefonts pkgsUnfree.vista-fonts];
     preferences.persistence.data.directories = [
       "Downloads"
       "Documents"
