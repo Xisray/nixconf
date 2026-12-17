@@ -18,7 +18,7 @@
   in {
     imports = [
       self.nixosModules.yazi
-      self.nixosModules.opencode
+      # self.nixosModules.opencode
       self.nixosModules.devenv
       self.nixosModules.nvim
     ];
