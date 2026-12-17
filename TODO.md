@@ -37,3 +37,5 @@
 - [ ] в fish не нравится ${pkgs.stdenv....}
 - [ ] wl-mirror
 - [ ] for screencast window rules
+- [ ] evaluation warning: wlib.toKdl has been moved to wlib.generators.toKdl and is now deprecated
+- [ ] evaluation warning: `services.pipewire.jack.enable` is deprecated, because it introduces global impurity via `LD_LIBRARY_PATH`. Use the `pw-jack` wrapper from `pipewire.jack` where necessary instead.
