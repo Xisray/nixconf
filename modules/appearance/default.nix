@@ -178,8 +178,13 @@
         XCURSOR_THEME = cfg.cursor.name;
         XCURSOR_SIZE = cfg.cursor.size;
       };
-      homefs.files.".local/icons/${cfg.cursor.name}".source = "${cfg.cursor.package}/share/icons/${cfg.cursor.name}";
+      xdg.icons.fallbackCursorThemes = [cfg.cursor.name];
+      # homefs.files.".local/icons/${cfg.cursor.name}".source = "${cfg.cursor.package}/share/icons/${cfg.cursor.name}";
       homefs.files.".icons/${cfg.cursor.name}".source = "${cfg.cursor.package}/share/icons/${cfg.cursor.name}";
+      homefs.files.".icons/default/index.theme".text = ''
+        [Icon Theme]
+        Inherits=${cfg.cursor.name}
+      '';
       fonts = {
         packages =
           cfg.fonts.packages

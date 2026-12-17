@@ -1,7 +1,17 @@
 {
   flake.nixosModules.steam = {
+    config,
+    pkgs,
+    ...
+  }: {
     programs.steam = {
       enable = true;
+      # extraPackages = [config.appearance.cursor.package];
+      # package = pkgs.steam.override {
+      #   extraProfile = ''
+      #     export XCURSOR_PATH="${config.appearance.cursor.package}/share/icons''${XCURSOR_PATH:+:$XCURSOR_PATH}"
+      #   '';
+      # };
     };
     boot.kernel.sysctl = {
       # "kernel.sched_cfs_bandwidth_slice_us" = 3000;
