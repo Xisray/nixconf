@@ -191,6 +191,20 @@
         };
       };
       plugins = {
+        "obsidian.nvim" = {
+          package = pkgs.vimPlugins.obsidian-nvim;
+          after.setup = {
+            workspaces = [
+              {
+                name = "main";
+                path = "~/Documents/vault";
+              }
+            ];
+          };
+        };
+        "snacks.nvim" = {
+          package = pkgs.vimPlugins.snacks-nvim;
+        };
         "blink.cmp" = {
           package = pkgs.vimPlugins.blink-cmp;
           lazy = false;
@@ -334,6 +348,11 @@
             hover = true;
             completion = true;
           };
+        };
+        pawnforge = {
+          cmd = ["pawnforge-lsp" "--stdio"];
+          filetypes = ["pawn" "amxxpawn"];
+          root_markers = [".git" "scripting" "include"];
         };
 
         clangd = {
