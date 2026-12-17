@@ -11,9 +11,14 @@
     ];
     programs.firefox.nativeMessagingHosts.packages = [keepassxc];
     preferences = {
-      persistence.cache.directories = [
-        ".cache/keepassxc"
-      ];
+      persistence = {
+        data.directories = [
+          ".local/state/keepassxc"
+        ];
+        # cache.directories = [
+        #   ".cache/keepassxc"
+        # ];
+      };
       wm.rules.windows = [
         {
           match.title = "^Unlock Database - KeePassXC$";
