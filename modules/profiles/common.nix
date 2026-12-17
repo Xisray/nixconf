@@ -37,6 +37,7 @@
       self.nixosModules.fpatcher
       self.nixosModules.qview
       self.nixosModules.mpv
+      self.nixosModules.codex-app
     ];
     appearance.wallpapers.source = inputs.wallpapers;
     appearance.fonts.packages = [pkgsUnfree.corefonts pkgs.vista-fonts];
@@ -47,6 +48,14 @@
       "Pictures"
       ".ssh"
     ];
+    programs.nix-ld = {
+      enable = true;
+      libraries = with pkgs; [
+        stdenv.cc.cc.lib
+        zlib
+        openssl
+      ];
+    };
 
     fonts.fontconfig = {
       enable = true;
