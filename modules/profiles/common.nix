@@ -1,5 +1,6 @@
 {self, ...}: {
   flake.nixosModules.common = {
+    lib,
     pkgs,
     pkgsUnfree,
     inputs,

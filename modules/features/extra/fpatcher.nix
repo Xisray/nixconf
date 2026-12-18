@@ -81,13 +81,13 @@
         ...
       }: let
         gen = toTOML.generate "content.toml" content;
+        patch = toJSON.generate "content.json" content;
       in
         mkFormat {
           inherit gen before after;
           merge = ''
-            ${jq} -s '.[0] * .[1]' \
-              <(${toml2json} < "$file") \
-              <(${toml2json} < ${gen}) \
+            ${toml2json} < "$file" \
+              | ${jq} --slurpfile patch ${patch} '. * $patch[0]' \
               | ${json2toml} > "$tmp"
           '';
         };

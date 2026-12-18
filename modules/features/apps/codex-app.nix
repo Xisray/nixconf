@@ -20,6 +20,7 @@
     user.packages = [
       chatgpt
     ];
+    appearance.targets.chatgpt.enable = true;
     preferences.persistence = {
       data.directories = [
         ".codex"
